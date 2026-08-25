@@ -106,8 +106,8 @@ npm run lint
 - Dark/light mode toggle
 - Interactive UI components with scroll animations
 - SEO optimized with dynamic sitemap and robots config
-- Dynamic project filtering
-- Live GitHub stats card
+- Dynamic project filtering.
+- Live GitHub stats card.
 
 ## Contact
 
